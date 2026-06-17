@@ -1,0 +1,28 @@
+# Quartus Prime temporary and database directories
+db/
+incremental_db/
+
+# Build and compilation outputs
+output_files/
+simulation/
+
+# Workspace user settings
+*.qws
+
+# Intermediate compile files
+*.rpt
+*.chg
+*.htm
+*.smsg
+*.summary
+*.pin
+*.done
+*.jdi
+*.map
+*.fit
+*.pow
+*.sta
+*.sof
+*.pof
+*.bak
+*.lnk
